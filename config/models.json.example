@@ -1,0 +1,17 @@
+{
+  "models": [
+    "gpt-4o",
+    "gpt-4o-mini",
+    "gpt-4.1",
+    "gpt-5.2",
+    "Qwen/Qwen2.5-VL-7B-Instruct"
+  ],
+  "default": "gpt-4o",
+  "providers": {
+    "gpt-4o": {"provider": "openai", "base_url": "", "api_key": ""},
+    "gpt-4o-mini": {"provider": "openai", "base_url": "", "api_key": ""},
+    "gpt-4.1": {"provider": "openai", "base_url": "", "api_key": ""},
+    "gpt-5.2": {"provider": "openai", "base_url": "", "api_key": ""},
+    "Qwen/Qwen2.5-VL-7B-Instruct": {"provider": "openai", "base_url": "", "api_key": ""}
+  }
+}

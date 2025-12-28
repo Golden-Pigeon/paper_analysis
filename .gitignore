@@ -1,0 +1,29 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Node / Vite
+node_modules/
+frontend/node_modules/
+frontend/dist/
+*.log
+
+outputs/
+uploads/
+
+node_modules/
+dist/
+config/models.json
+
+*.pptx
+
+*.pdf
+
+test_*.py

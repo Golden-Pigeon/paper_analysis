@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+:root {
+  --bg: #0b1224;
+  --panel: #0f1a2f;
+  --panel-strong: #111f38;
+  --accent: #22d3ee;
+  --accent-2: #f59e0b;
+  --muted: #7c879c;
+  --text: #e2e8f0;
+  --success: #34d399;
+  --warn: #fbbf24;
+  --danger: #ef4444;
+  --border: rgba(255, 255, 255, 0.08);
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Space Grotesk", "SF Pro Display", "Helvetica Neue", system-ui, -apple-system, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at 16% 20%, rgba(34, 211, 238, 0.08), transparent 28%),
+    radial-gradient(circle at 80% 8%, rgba(245, 158, 11, 0.07), transparent 25%),
+    linear-gradient(135deg, #090f1d, #0c1628 55%, #0b1224);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
