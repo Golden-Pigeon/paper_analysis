@@ -179,18 +179,13 @@ def read_model_config():
 
 def resolve_model_provider(model_name: str):
     cfg = read_model_config()
-    alias = {
-        "Qwen/Qwen2.5-VL-7B-Instruct": "gpt-4o",
-    }
-    actual_model = alias.get(model_name, model_name)
-
     providers = cfg.get("providers", {})
-    prov = providers.get(actual_model, {})
+    prov = providers.get(model_name, {})
     provider = prov.get("provider", "openai")
     base_url = prov.get("base_url") or os.getenv("OPENAI_BASE_URL") or os.getenv("OPENAI_API_BASE")
     # Prefer explicit api_key in config; fall back to environment for convenience
     api_key = prov.get("api_key") or os.getenv("OPENAI_API_KEY")
-    return actual_model, provider, base_url, api_key
+    return model_name, provider, base_url, api_key
 
 
 def run_job_subprocess(job_id: str, pdf_path: str, model: str, tikz: bool):
